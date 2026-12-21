@@ -1,54 +1,145 @@
+<div align="center">
 
+<a href="https://upadhyaysaptarshi.xyz/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&height=56&lines=Hi%2C+I%27m+Saptarshi+Upadhyay;Pre-Final+Year+%40+Jadavpur+University;Software+Engineer+%C2%B7+AI%2FML+Enthusiast;Building+Intelligent+Applications;Exploring+Computer+Vision+%26+Generative+AI" alt="Hi, I'm Saptarshi Upadhyay" />
+</a>
 
-<br>
+<p><i>Writes code in a procrastinating yet somehow functional manner.<br/>Lately, more functional than procrastinating.</i></p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&pause=1000&color=9D7CFF&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Saptarshi+Upadhyay)](https://git.io/typing-svg)
+<a href="https://upadhyaysaptarshi.xyz/"><img src="https://img.shields.io/badge/Portfolio-upadhyaysaptarshi.xyz-8B5CF6?style=for-the-badge&labelColor=161B22" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/saptarshi-upadhyay"><img src="https://img.shields.io/badge/LinkedIn-saptarshi--upadhyay-3B82F6?style=for-the-badge&labelColor=161B22" alt="LinkedIn" /></a>
+<a href="mailto:upadhyay.saptarshi@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-22D3EE?style=for-the-badge&labelColor=161B22" alt="Email" /></a>
 
-<hr/>
+</div>
 
-<p align="center" style="font-size: 1.05em; color: #6a737d; max-width: 600px; margin: auto;">
-  <i>Just another engineering student writing code in a procrastinating yet somehow functional manner.</i>
-</p>
+## About
 
-<hr>
-<p align="center">
-  <a href="https://upadhyaysaptarshi.xyz/" target="_blank">
-    <img 
-      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=9D7CFF&center=true&vCenter=true&width=700&lines=My+Portfolio;portfolio-26-beryl.vercel.app" 
-      alt="My Portfolio" 
-    />
-  </a>
-</p>
+- **Studying** B.Tech in Information Technology at Jadavpur University, pre-final year, CGPA 9.09.
+- **Worked** as a Software Engineering Intern at Aarish Technologies Inc.
+- **Competes** on LeetCode (Knight) and Codeforces (Specialist), which is where most of my problem-solving habits come from.
+- **Builds** at the meeting point of full-stack engineering and AI/ML: computer vision, generative models, and the backend work that makes them usable.
+- **Prefers** projects that are honest about their limits: deterministic logic with tests, models with measured numbers, and a *Limitations* section in the README.
 
-<hr style="width: 60%; border: 0.5px solid #30363d; margin: 20px auto;">
+<!-- TODO: link these two badges once the profile URLs are confirmed -->
+<img src="https://img.shields.io/badge/LeetCode-Knight-FFA116?style=flat-square&logo=leetcode&logoColor=FFA116&labelColor=161B22" alt="LeetCode Knight" />
+<img src="https://img.shields.io/badge/Codeforces-Specialist-03A89E?style=flat-square&logo=codeforces&logoColor=1F8ACB&labelColor=161B22" alt="Codeforces Specialist" />
+
+**Currently exploring:** Generative AI · Reinforcement Learning · Agentic AI systems
+
+## Featured Work
+
+<!-- TODO: add the Esquisse repository link once it is public -->
+**Esquisse** &nbsp;<sub>neural style transfer · computer vision</sub><br/>
+An AdaIN-based neural style transfer project that turns architectural sketches into photorealistic, stylized renders.
+
+**[Binivex](https://github.com/saptarshiUpadhyay2006/Binivex)** &nbsp;<sub>full-stack · applied AI</sub><br/>
+A stock-market dashboard with watchlists, alerts and background scans that flag statistically unusual moves. Gemini explains only the flagged events, and its output is checked against the computed numbers, with a deterministic fallback when a check fails.<br/>
+<sub>`Next.js` `TypeScript` `MongoDB` `Inngest` `Gemini` `Finnhub`</sub>
+
+**[GreenLens](https://github.com/saptarshiUpadhyay2006/GreenLens)** &nbsp;<sub>full-stack · ML</sub><br/>
+A household sustainability tracker. Bills are read by OCR and reviewed before saving, unusual months are flagged with a robust z-score, an XGBoost quantile model gives a P10–P90 consumption benchmark, and rewards run on an append-only, idempotent token ledger.<br/>
+<sub>`Next.js` `Express` `FastAPI` `XGBoost` `Tesseract` `MongoDB`</sub>
+
+**[HomeQuest](https://github.com/saptarshiUpadhyay2006/HomeQuest)** &nbsp;<sub>full-stack</sub><br/>
+An Airbnb-style rental platform and my college major project. Plain-English searches are turned into filters by Gemini, a unique index per listing-night prevents double bookings, and Razorpay test-mode payments are signature-verified, with refunds on cancellation.<br/>
+<sub>`Node.js` `Express` `MongoDB` `EJS` `Passport` `Razorpay`</sub>
+
+**[Voxitence](https://github.com/saptarshiUpadhyay2006/Voxitence)** &nbsp;<sub>computer vision · audio ML</sub><br/>
+Attendance with AI: face recognition from a class photo (dlib embeddings + SVM) and speaker identification from voice (Resemblyzer embeddings), behind teacher and student dashboards.<br/>
+<sub>`Python` `Streamlit` `scikit-learn` `dlib` `Resemblyzer` `Supabase`</sub>
+
+## Tech Stack
+
+**Languages**<br/>
+<img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
+<img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+
+**Frontend**<br/>
+<img src="https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=8B5CF6" alt="CSS3" />
+<img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/React_Native-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/Redux-161B22?style=flat-square&logo=redux&logoColor=764ABC" alt="Redux" />
+<img src="https://img.shields.io/badge/React_Router-161B22?style=flat-square&logo=reactrouter&logoColor=CA4245" alt="React Router" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Bootstrap-161B22?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/DaisyUI-161B22?style=flat-square&logo=daisyui&logoColor=FFC63A" alt="DaisyUI" />
+
+**Backend**<br/>
+<img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+<img src="https://img.shields.io/badge/EJS-161B22?style=flat-square&logo=ejs&logoColor=B4CA65" alt="EJS" />
+<img src="https://img.shields.io/badge/Socket.io-161B22?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
+
+**Databases & BaaS**<br/>
+<img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+<img src="https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+
+**AI / ML & Data**<br/>
+<img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/Matplotlib-161B22?style=flat-square" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/TensorFlow-161B22?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/Streamlit-161B22?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit" />
+
+**Tools, Cloud & Deployment**<br/>
+<img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F03C2E" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitLab_CI-161B22?style=flat-square&logo=gitlab&logoColor=FC6D26" alt="GitLab CI" />
+<img src="https://img.shields.io/badge/npm-161B22?style=flat-square&logo=npm&logoColor=CB3837" alt="npm" />
+<img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=9135FF" alt="Vite" />
+<img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+<img src="https://img.shields.io/badge/Netlify-161B22?style=flat-square&logo=netlify&logoColor=00C7B7" alt="Netlify" />
+<img src="https://img.shields.io/badge/Render-161B22?style=flat-square&logo=render&logoColor=white" alt="Render" />
+<img src="https://img.shields.io/badge/AWS-161B22?style=flat-square" alt="AWS" />
+<img src="https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
+<img src="https://img.shields.io/badge/Canva-161B22?style=flat-square" alt="Canva" />
+
+**Also worked with**<br/>
+<img src="https://img.shields.io/badge/Three.js-161B22?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+<img src="https://img.shields.io/badge/WebGL-161B22?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
+<img src="https://img.shields.io/badge/Web3.js-161B22?style=flat-square&logo=web3dotjs&logoColor=F16822" alt="Web3.js" />
+<img src="https://img.shields.io/badge/Chart.js-161B22?style=flat-square&logo=chartdotjs&logoColor=FF6384" alt="Chart.js" />
+<img src="https://img.shields.io/badge/Jest-161B22?style=flat-square&logo=jest&logoColor=C21325" alt="Jest" />
+
+## GitHub Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
+  <img src="./profile/stats-dark.svg" alt="GitHub stats" width="49%" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
+  <img src="./profile/top-langs-dark.svg" alt="Most used languages" width="49%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=saptarshiUpadhyay2006&background=0D1117&border=30363D&stroke=30363D&ring=8B5CF6&fire=22D3EE&currStreakNum=FFFFFF&currStreakLabel=A78BFA&sideNums=C9D1D9&sideLabels=A78BFA&dates=8B949E&border_radius=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=saptarshiUpadhyay2006&background=FFFFFF&border=D0D7DE&stroke=D0D7DE&ring=7C3AED&fire=0891B2&currStreakNum=24292F&currStreakLabel=7C3AED&sideNums=24292F&sideLabels=7C3AED&dates=57606A&border_radius=8" />
+  <img src="https://streak-stats.demolab.com/?user=saptarshiUpadhyay2006&background=0D1117&border=30363D&stroke=30363D&ring=8B5CF6&fire=22D3EE&currStreakNum=FFFFFF&currStreakLabel=A78BFA&sideNums=C9D1D9&sideLabels=A78BFA&dates=8B949E&border_radius=8" alt="Contribution streak" width="98%" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saptarshiUpadhyay2006/saptarshiUpadhyay2006/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saptarshiUpadhyay2006/saptarshiUpadhyay2006/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Spuk2006-glitch/Spuk2006-glitch/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/saptarshiUpadhyay2006/saptarshiUpadhyay2006/output/github-snake.svg" alt="Contribution snake eating the contribution graph" width="98%" />
 </picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saptarshi-upadhyay) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:upadhyay.saptarshi@gmail.com) 
+<br/><br/>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=flat&logo=chart.js&logoColor=white)![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=flat&logo=ejs&logoColor=black) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=flat&logo=streamlit&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat&logo=web3.js&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=flat) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=flat&logo=three.js&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=flat&logo=daisyui&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=flat&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=flat&logo=jest&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=saptarshiUpadhyay2006&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=saptarshiUpadhyay2006&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=saptarshiUpadhyay2006&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<sub>More of my work lives at <a href="https://upadhyaysaptarshi.xyz/">upadhyaysaptarshi.xyz</a></sub>
+<br/>
+<a href="https://u8views.com/github/saptarshiUpadhyay2006"><img src="https://u8views.com/api/v1/github/profiles/204390541/views/day-week-month-total-count.svg" alt="Profile views" /></a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=saptarshiUpadhyay2006&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://visitcount.itsvg.in/api?id=Spuk2006-glitch&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-
-
-<a href="https://u8views.com/github/saptarshiUpadhyay2006"><img src="https://u8views.com/api/v1/github/profiles/204390541/views/day-week-month-total-count.svg"></a>
+</div>
